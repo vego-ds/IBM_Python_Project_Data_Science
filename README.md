@@ -1,5 +1,7 @@
 # 📈 IBM Data Science: Stock & Revenue Dashboard
 
+![Stock and Revenue Dashboard](images/dashboard-screenshot.png)
+
 ## Project Overview
 This project was completed as part of the **IBM Data Science Professional Certificate**. The goal is to extract historical stock data and revenue figures for **Tesla** and **GameStop** to visualize the relationship between share price and financial performance.
 
@@ -15,4 +17,3 @@ To run this project locally, ensure you have Python 3 installed and run:
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/vego-ds/IBM_Python_Project_Data_Science.git
-                                                                            ```
